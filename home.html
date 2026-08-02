@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BookNest | Online Bookstore Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="home.html" class="logo">📚 Book<span>Nest</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="buyer.html">Shop</a></li>
+        <li><a href="seller.html">Sell With Us</a></li>
+        <li><a href="buyerregistration.html">Buyer Sign Up</a></li>
+        <li><a href="sellerregistration.html">Seller Sign Up</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="darkModeToggle" title="Toggle dark mode">🌙</button>
+        <button class="icon-btn" title="Cart">🛒<span class="cart-badge" id="cartBadge">0</span></button>
+        <button class="hamburger" id="hamburger">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="container">
+      <h1>Every Great Story Starts on a Shelf.</h1>
+      <p>BookNest connects readers and independent sellers on one platform — discover rare titles, sell your own collection, and manage everything from one dashboard.</p>
+      <div class="hero-actions">
+        <a href="buyer.html" class="btn btn-primary">Browse Books</a>
+        <a href="sellerregistration.html" class="btn btn-outline">Start Selling</a>
+      </div>
+      <div class="search-bar">
+        <input type="text" placeholder="Search by title, author or genre...">
+        <button onclick="window.location.href='buyer.html'">Search</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== STATS STRIP ===== -->
+  <section class="section" style="padding-top:40px; padding-bottom:0;">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <h3>12,500+</h3>
+        <p>Books Listed</p>
+      </div>
+      <div class="stat-card">
+        <h3>3,200+</h3>
+        <p>Active Sellers</p>
+      </div>
+      <div class="stat-card">
+        <h3>48,000+</h3>
+        <p>Happy Buyers</p>
+      </div>
+      <div class="stat-card">
+        <h3>4.8 / 5</h3>
+        <p>Average Rating</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED BOOKS ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured This Week</h2>
+        <p>Handpicked titles trending across the BookNest community</p>
+      </div>
+      <div class="book-grid" id="bookGrid"></div>
+      <div style="text-align:center; margin-top:36px;">
+        <a href="buyer.html" class="btn btn-primary">View Full Catalog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section" style="background:var(--surface);">
+    <div class="container">
+      <div class="section-title">
+        <h2>How BookNest Works</h2>
+        <p>Simple for buyers. Powerful for sellers.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>1</h3>
+          <p>Create your buyer or seller account in under a minute</p>
+        </div>
+        <div class="stat-card">
+          <h3>2</h3>
+          <p>Browse curated listings or upload your own inventory</p>
+        </div>
+        <div class="stat-card">
+          <h3>3</h3>
+          <p>Track orders, stock and earnings from your dashboard</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>What Our Community Says</h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Found three out-of-print titles I'd been hunting for years. Delivery was quick too."</p>
+          <p style="margin-top:12px; font-weight:600;">— Ananya, Buyer</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The seller dashboard makes inventory tracking effortless. My small shop finally feels organized."</p>
+          <p style="margin-top:12px; font-weight:600;">— Rakesh, Seller</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★☆</div>
+          <p>"Clean interface, great filters, and the price alerts are a nice touch."</p>
+          <p style="margin-top:12px; font-weight:600;">— Divya, Buyer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>BookNest</h4>
+          <p>An online bookstore management system built to connect readers and sellers seamlessly.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="buyer.html">Shop</a></li>
+            <li><a href="seller.html">Sell With Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Account</h4>
+          <ul>
+            <li><a href="buyerregistration.html">Buyer Sign Up</a></li>
+            <li><a href="sellerregistration.html">Seller Sign Up</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>support@booknest.com</li>
+            <li>Visakhapatnam, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 BookNest. Built as an academic project — HTML, CSS & JavaScript.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

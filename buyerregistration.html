@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buyer Sign Up | BookNest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="home.html" class="logo">📚 Book<span>Nest</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="buyer.html">Shop</a></li>
+        <li><a href="seller.html">Sell With Us</a></li>
+        <li><a href="buyerregistration.html" class="active">Buyer Sign Up</a></li>
+        <li><a href="sellerregistration.html">Seller Sign Up</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="darkModeToggle" title="Toggle dark mode">🌙</button>
+        <button class="hamburger" id="hamburger">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="form-wrapper fade-in">
+      <h2>Create Your Buyer Account</h2>
+      <p class="subtitle">Join thousands of readers finding their next favorite book.</p>
+
+      <form id="buyerRegForm" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your full name">
+          <p class="error-msg">Name must be at least 3 characters.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com">
+          <p class="error-msg">Please enter a valid email address.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="text" id="phone" placeholder="10-digit mobile number">
+          <p class="error-msg">Enter a valid 10-digit phone number.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="At least 6 characters">
+          <div class="password-strength"><div class="password-strength-bar"></div></div>
+          <p class="error-msg">Password must be at least 6 characters.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <input type="password" id="confirmPassword" placeholder="Re-enter password">
+          <p class="error-msg">Passwords do not match.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="genre">Favorite Genre</label>
+          <select id="genre">
+            <option>Fiction</option>
+            <option>Sci-Fi</option>
+            <option>Education</option>
+            <option>Business</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;">Create Account</button>
+      </form>
+
+      <p class="form-footer">Already have an account? <a href="home.html" style="color:var(--primary); font-weight:600;">Log in</a></p>
+      <p class="form-footer">Want to sell instead? <a href="sellerregistration.html" style="color:var(--primary); font-weight:600;">Sign up as a seller</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        &copy; 2026 BookNest. Built as an academic project — HTML, CSS & JavaScript.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

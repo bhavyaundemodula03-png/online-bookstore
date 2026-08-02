@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seller Dashboard | BookNest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="home.html" class="logo">📚 Book<span>Nest</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="buyer.html">Shop</a></li>
+        <li><a href="seller.html" class="active">Sell With Us</a></li>
+        <li><a href="buyerregistration.html">Buyer Sign Up</a></li>
+        <li><a href="sellerregistration.html">Seller Sign Up</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="darkModeToggle" title="Toggle dark mode">🌙</button>
+        <button class="hamburger" id="hamburger">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" style="padding:50px 0;">
+    <div class="container">
+      <h1 style="font-size:2rem;">Seller Dashboard</h1>
+      <p>Track your listings, orders and earnings at a glance.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>32</h3>
+          <p>Active Listings</p>
+        </div>
+        <div class="stat-card">
+          <h3>₹48,250</h3>
+          <p>Total Earnings</p>
+        </div>
+        <div class="stat-card">
+          <h3>17</h3>
+          <p>Orders This Month</p>
+        </div>
+        <div class="stat-card">
+          <h3>4.6 ★</h3>
+          <p>Seller Rating</p>
+        </div>
+      </div>
+
+      <div class="section-title" style="text-align:left; margin-bottom:20px;">
+        <h2 style="font-size:1.4rem;">Your Inventory</h2>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Genre</th>
+              <th>Price</th>
+              <th>Stock</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>The Silent Orbit</td>
+              <td>Sci-Fi</td>
+              <td>₹349</td>
+              <td>12</td>
+              <td><span class="badge">In Stock</span></td>
+              <td><button class="btn btn-primary btn-small">Edit</button></td>
+            </tr>
+            <tr>
+              <td>Whispers of Deccan</td>
+              <td>Fiction</td>
+              <td>₹299</td>
+              <td>3</td>
+              <td><span class="badge low-stock">Low Stock</span></td>
+              <td><button class="btn btn-primary btn-small">Edit</button></td>
+            </tr>
+            <tr>
+              <td>The Last Ledger</td>
+              <td>Business</td>
+              <td>₹399</td>
+              <td>0</td>
+              <td><span class="badge low-stock">Out of Stock</span></td>
+              <td><button class="btn btn-primary btn-small">Restock</button></td>
+            </tr>
+            <tr>
+              <td>Machine Minds</td>
+              <td>Education</td>
+              <td>₹549</td>
+              <td>15</td>
+              <td><span class="badge">In Stock</span></td>
+              <td><button class="btn btn-primary btn-small">Edit</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="text-align:center; margin-top:30px;">
+        <button class="btn btn-primary" onclick="showToast('Add Listing form coming soon!')">+ Add New Listing</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        &copy; 2026 BookNest. Built as an academic project — HTML, CSS & JavaScript.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

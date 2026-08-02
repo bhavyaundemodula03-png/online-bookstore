@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop | BookNest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="home.html" class="logo">📚 Book<span>Nest</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="buyer.html" class="active">Shop</a></li>
+        <li><a href="seller.html">Sell With Us</a></li>
+        <li><a href="buyerregistration.html">Buyer Sign Up</a></li>
+        <li><a href="sellerregistration.html">Seller Sign Up</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="darkModeToggle" title="Toggle dark mode">🌙</button>
+        <button class="icon-btn" title="Cart">🛒<span class="cart-badge" id="cartBadge">0</span></button>
+        <button class="hamburger" id="hamburger">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" style="padding:50px 0;">
+    <div class="container">
+      <h1 style="font-size:2rem;">Browse the Full Catalog</h1>
+      <p>Filter by genre, search by title or author, and sort by price or rating.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="filter-bar">
+        <input type="text" id="searchInput" placeholder="Search title or author...">
+        <select id="genreFilter">
+          <option value="all">All Genres</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Sci-Fi">Sci-Fi</option>
+          <option value="Education">Education</option>
+          <option value="Business">Business</option>
+        </select>
+        <select id="sortFilter">
+          <option value="default">Sort: Default</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="rating">Rating: High to Low</option>
+        </select>
+      </div>
+
+      <div class="book-grid" id="bookGrid"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        &copy; 2026 BookNest. Built as an academic project — HTML, CSS & JavaScript.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
